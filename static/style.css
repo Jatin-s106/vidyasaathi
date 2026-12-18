@@ -1,0 +1,99 @@
+:root{
+  --indigo:#4f46e5; --indigo-d:#3730a3; --indigo-l:#eef2ff;
+  --teal:#0d9488; --amber:#f59e0b; --green:#16a34a; --red:#dc2626;
+  --ink:#1e1b4b; --muted:#6b7280; --line:#e5e7eb; --bg:#f6f7fb; --card:#fff;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans","FreeSans",sans-serif;
+  background:var(--bg);color:var(--ink);display:flex;flex-direction:column;max-width:760px;margin:0 auto;
+  box-shadow:0 0 0 1px #eceef5;line-height:1.5}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+
+/* header */
+.top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;
+  background:linear-gradient(120deg,var(--indigo),#7c3aed);color:#fff}
+.brand{display:flex;gap:10px;align-items:center}
+.logo{width:40px;height:40px;border-radius:12px;background:#ffffff26;display:grid;place-items:center;font-size:22px}
+.brand h1{font-size:18px;line-height:1.1}
+.brand p{font-size:12px;opacity:.85}
+.lang{display:flex;background:#ffffff26;border-radius:999px;padding:3px}
+.lang button{padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600;color:#fff}
+.lang button.on{background:#fff;color:var(--indigo-d)}
+
+/* layout */
+main{flex:1;min-height:0;position:relative;display:flex;flex-direction:column}
+.tab{display:none;flex:1;min-height:0;padding:16px;overflow-y:auto}
+.tab.active{display:flex;flex-direction:column}
+h2{font-size:20px;margin-bottom:2px}
+.muted{color:var(--muted);font-size:14px;margin-bottom:12px}
+
+/* chat */
+.messages{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding-bottom:8px}
+.msg{max-width:88%;padding:10px 14px;border-radius:18px;font-size:15px;box-shadow:0 1px 2px #0000000d;word-wrap:break-word}
+.msg.bot{background:var(--card);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.user{background:var(--indigo);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.msg b{font-weight:700}
+.typing{color:var(--muted);font-style:italic}
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding:6px 0 10px}
+.chip{background:var(--indigo-l);color:var(--indigo-d);border:1px solid #c7d2fe;border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:600}
+.chip:hover{background:#e0e7ff}
+.composer{display:flex;gap:8px;padding-top:4px}
+.composer input{flex:1;border:1px solid var(--line);background:#fff;border-radius:999px;padding:12px 16px;font:inherit;outline:none}
+.composer input:focus{border-color:var(--indigo);box-shadow:0 0 0 3px #4f46e522}
+.composer button{width:46px;height:46px;border-radius:50%;background:var(--indigo);color:#fff;font-size:18px}
+
+/* cards */
+.card{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:0 1px 3px #0000000f;margin-bottom:14px}
+.quiz .qtitle{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--indigo);font-weight:700}
+.quiz .q{font-size:17px;font-weight:600;margin:6px 0 12px}
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;margin-bottom:8px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-size:15px}
+.opt:hover:not([disabled]){border-color:var(--indigo);background:var(--indigo-l)}
+.opt.right{border-color:var(--green);background:#dcfce7}
+.opt.wrong{border-color:var(--red);background:#fee2e2}
+.opt[disabled]{cursor:default}
+.feedback{margin-top:6px;padding:12px;border-radius:12px;font-size:14.5px}
+.feedback.ok{background:#f0fdf4;border:1px solid #bbf7d0}
+.feedback.no{background:#fef2f2;border:1px solid #fecaca}
+.btn{display:inline-block;background:var(--indigo);color:#fff;border-radius:999px;padding:9px 18px;font-weight:600;font-size:14px;margin:10px 8px 0 0}
+.btn.ghost{background:var(--indigo-l);color:var(--indigo-d)}
+.pill-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.pill{padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:13.5px;font-weight:600}
+.pill.on{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.level-tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:#fef3c7;color:#92400e;font-weight:700;margin-left:6px}
+
+/* progress */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.tile{background:var(--card);border-radius:14px;padding:12px 6px;text-align:center;box-shadow:0 1px 3px #0000000f}
+.tile b{display:block;font-size:22px;color:var(--indigo)}
+.tile span{font-size:11.5px;color:var(--muted)}
+.rec{background:linear-gradient(120deg,#ecfdf5,#eef2ff);border:1px solid #c7d2fe}
+.rec h3{font-size:15px;margin-bottom:2px}
+.subject{margin:14px 0 6px;font-weight:700;font-size:14px}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:14px}
+.bar-row .name{flex:0 0 150px}
+.bar{flex:1;height:10px;background:#e5e7eb;border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--indigo));transition:width .6s}
+.bar-row .pct{width:42px;text-align:right;color:var(--muted);font-size:13px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:8px 12px;font-size:13px}
+.name-edit{display:flex;gap:8px;margin-bottom:14px}
+.name-edit input{flex:1;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit}
+
+/* library */
+.lib-grid{display:grid;grid-template-columns:1fr;gap:10px}
+.lib-card{background:var(--card);border-radius:14px;padding:12px 14px;border-left:5px solid var(--indigo);box-shadow:0 1px 3px #0000000f;text-align:left;width:100%}
+.lib-card h4{font-size:15px}
+.lib-card p{font-size:13.5px;color:var(--muted);margin-top:2px}
+
+/* tab bar */
+.tabbar{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar button{padding:8px 0 7px;font-size:12px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:1px}
+.tabbar button span{font-size:19px}
+.tabbar button.active{color:var(--indigo);font-weight:700}
+
+@media (max-width:480px){
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .bar-row .name{flex-basis:110px;font-size:13px}
+}

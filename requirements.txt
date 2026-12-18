@@ -1,0 +1,4 @@
+flask>=3.0
+scikit-learn>=1.4
+# only needed for tools/take_screenshots.py
+playwright>=1.40

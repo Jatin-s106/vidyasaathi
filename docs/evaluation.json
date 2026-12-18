@@ -1,0 +1,111 @@
+{
+  "threshold": 0.12,
+  "dev": {
+    "n": 48,
+    "top1": 48,
+    "top3": 48,
+    "top1_acc": 100.0,
+    "top3_acc": 100.0,
+    "misses": []
+  },
+  "held_out": {
+    "n": 24,
+    "top1": 19,
+    "top3": 22,
+    "top1_acc": 79.2,
+    "top3_acc": 91.7,
+    "misses": [
+      {
+        "query": "what is 2/3 times 3/4",
+        "expected": "fractions",
+        "got": []
+      },
+      {
+        "query": "if I flip two coins what are the chances both land heads",
+        "expected": "probability",
+        "got": [
+          [
+            "probability",
+            0.116
+          ],
+          [
+            "water_cycle",
+            0.061
+          ],
+          [
+            "fractions",
+            0.053
+          ]
+        ]
+      },
+      {
+        "query": "what is the role of stomata in leaves",
+        "expected": "photosynthesis",
+        "got": [
+          [
+            "water_cycle",
+            0.194
+          ],
+          [
+            "photosynthesis",
+            0.179
+          ]
+        ]
+      },
+      {
+        "query": "why do bulbs in a house stay on when one fuses",
+        "expected": "electricity_basics",
+        "got": []
+      },
+      {
+        "query": "how does a computer understand the intent of my message",
+        "expected": "nlp",
+        "got": [
+          [
+            "nlp",
+            0.119
+          ],
+          [
+            "neural_networks",
+            0.063
+          ]
+        ]
+      }
+    ]
+  },
+  "out_of_scope": {
+    "n": 12,
+    "rejected": 8,
+    "rejected_pct": 66.7,
+    "false_accepts": [
+      {
+        "query": "what is the score of the India match",
+        "matched": [
+          "percentages",
+          0.127
+        ]
+      },
+      {
+        "query": "how to learn guitar",
+        "matched": [
+          "machine_learning",
+          0.157
+        ]
+      },
+      {
+        "query": "what is the history of the Mughal empire",
+        "matched": [
+          "what_is_ai",
+          0.136
+        ]
+      },
+      {
+        "query": "balance this chemical equation H2 + O2",
+        "matched": [
+          "linear_equations",
+          0.243
+        ]
+      }
+    ]
+  }
+}

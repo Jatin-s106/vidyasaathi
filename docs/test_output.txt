@@ -1,0 +1,20 @@
+test_harder_correct_answer_gains_more ... ok
+test_level_thresholds ... ok
+test_mastery_moves_in_right_direction ... ok
+test_streak_logic ... ok
+test_chat_quiz_answer_progress_roundtrip ... ok
+test_home_and_library ... ok
+test_validation ... ok
+test_english_and_hindi_search ... ok
+test_every_topic_has_three_levels_and_valid_answers ... ok
+test_out_of_scope_rejected ... ok
+test_prerequisites_exist ... ok
+test_badges ... ok
+test_difficulty_adapts_after_correct_answers ... ok
+test_everything_mastered ... ok
+test_explain_and_followups_use_context ... ok
+test_greeting_progress_topics_and_fallback ... ok
+test_quiz_does_not_leak_answer_and_updates_mastery ... ok
+test_recommendation_respects_prerequisites ... ok
+Ran 18 tests in 0.175s
+OK

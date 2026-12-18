@@ -1,0 +1,225 @@
+{
+  "subjects": {
+    "Mathematics": {"icon": "📐", "color": "#6366f1"},
+    "Science": {"icon": "🔬", "color": "#10b981"},
+    "AI & Computing": {"icon": "🤖", "color": "#f59e0b"}
+  },
+  "topics": [
+    {
+      "id": "fractions",
+      "subject": "Mathematics",
+      "title": "Fractions",
+      "prerequisites": [],
+      "keywords": "fraction fractions numerator denominator add fractions subtract fractions multiply fractions divide fractions simplify lcm common denominator half quarter part of a whole",
+      "keywords_hi": "भिन्न अंश हर",
+      "simple": "A fraction shows a part of a whole. In 3/4, the bottom number (denominator) says the whole is cut into 4 equal parts, and the top number (numerator) says you take 3 of them.",
+      "detailed": "To add fractions with the same denominator, add the numerators: 2/7 + 3/7 = 5/7. With different denominators, first find a common denominator (the LCM): 1/2 + 1/3 = 3/6 + 2/6 = 5/6. To multiply, multiply tops and bottoms: 2/3 × 3/4 = 6/12 = 1/2. To divide, flip the second fraction and multiply. Finally, simplify by dividing the numerator and denominator by their greatest common factor.",
+      "example": "A pizza is cut into 8 slices and you eat 3. You ate 3/8 of the pizza and 5/8 is left.",
+      "tip": "Always simplify at the end: divide the numerator and denominator by the same number.",
+      "hindi": "भिन्न किसी पूरे का एक हिस्सा दर्शाती है। 3/4 में नीचे की संख्या (हर) बताती है कि पूरा 4 बराबर भागों में बँटा है और ऊपर की संख्या (अंश) बताती है कि हमने 3 भाग लिए।",
+      "questions": [
+        {"level": 1, "q": "What is the denominator in the fraction 3/5?", "options": ["3", "5", "8", "15"], "answer": "5", "explain": "The denominator is the bottom number. It tells into how many equal parts the whole is divided."},
+        {"level": 2, "q": "What is 1/2 + 1/3?", "options": ["2/5", "5/6", "1/6", "3/5"], "answer": "5/6", "explain": "Use a common denominator: 1/2 = 3/6 and 1/3 = 2/6, so the sum is 5/6."},
+        {"level": 3, "q": "Simplify 18/24 to its lowest terms.", "options": ["2/3", "3/4", "4/5", "5/6"], "answer": "3/4", "explain": "The greatest common factor of 18 and 24 is 6. 18 ÷ 6 = 3 and 24 ÷ 6 = 4, so the answer is 3/4."}
+      ]
+    },
+    {
+      "id": "percentages",
+      "subject": "Mathematics",
+      "title": "Percentages",
+      "prerequisites": ["fractions"],
+      "keywords": "percentage percent per cent discount offer off shop rupees profit loss increase decrease out of 100 interest sale price marks",
+      "keywords_hi": "प्रतिशत",
+      "simple": "A percentage is a fraction out of 100. 25% means 25 out of 100, which is the same as 1/4.",
+      "detailed": "To find p% of a number, multiply the number by p/100: 20% of 80 = 80 × 20/100 = 16. To turn a fraction into a percentage, multiply by 100: 3/5 = 60%. Percentage increase = (increase ÷ original) × 100. If a price rises from 200 to 250, the increase is 50/200 × 100 = 25%. Discounts work the same way: a 10% discount on ₹500 saves ₹50, so you pay ₹450.",
+      "example": "In a test you score 45 out of 60. Your percentage is 45/60 × 100 = 75%.",
+      "tip": "10% of any number is that number divided by 10. Use it to find other percentages quickly.",
+      "hindi": "प्रतिशत का मतलब है 100 में से कितना हिस्सा। 25% यानी 100 में से 25, जो 1/4 के बराबर है। किसी संख्या का p% निकालने के लिए संख्या को p/100 से गुणा करें, जैसे 80 का 20% = 80 × 20/100 = 16।",
+      "questions": [
+        {"level": 1, "q": "What is 50% of 200?", "options": ["50", "100", "150", "25"], "answer": "100", "explain": "50% is one half, and half of 200 is 100."},
+        {"level": 2, "q": "A shirt costs ₹800 and has a 25% discount. What is the sale price?", "options": ["₹600", "₹200", "₹700", "₹650"], "answer": "₹600", "explain": "25% of 800 is 200. Sale price = 800 − 200 = ₹600."},
+        {"level": 3, "q": "A price rises from ₹200 to ₹250. What is the percentage increase?", "options": ["20%", "25%", "50%", "12.5%"], "answer": "25%", "explain": "Increase = 50. Percentage increase = 50/200 × 100 = 25%."}
+      ]
+    },
+    {
+      "id": "linear_equations",
+      "subject": "Mathematics",
+      "title": "Linear Equations",
+      "prerequisites": ["fractions"],
+      "keywords": "linear equation solve for x y unknown expression variable algebra balance both sides slope intercept straight line graph y = mx + c",
+      "keywords_hi": "समीकरण रैखिक",
+      "simple": "A linear equation is like a balance: both sides are equal. To solve it, do the same thing to both sides until the unknown (x) is alone.",
+      "detailed": "Example: 2x + 3 = 11. Subtract 3 from both sides: 2x = 8. Divide both sides by 2: x = 4. Check by putting x = 4 back: 2(4) + 3 = 11, which is true. When x appears on both sides, collect the x-terms on one side first: 5x − 2 = 3x + 6 gives 2x = 8, so x = 4. The graph of y = mx + c is a straight line with slope m and y-intercept c.",
+      "example": "Ravi has some marbles. He gets 5 more and now has 12. So x + 5 = 12, which gives x = 7.",
+      "tip": "Whatever you do to one side, do to the other. Always check your answer by substituting it back.",
+      "hindi": "रैखिक समीकरण एक तराज़ू की तरह है जिसके दोनों पलड़े बराबर होते हैं। अज्ञात संख्या (x) को अकेला करने के लिए दोनों तरफ़ एक ही संक्रिया करें। जैसे 2x + 3 = 11 में दोनों ओर से 3 घटाएँ, फिर 2 से भाग दें, तो x = 4।",
+      "questions": [
+        {"level": 1, "q": "Solve for x: x + 5 = 12", "options": ["5", "7", "17", "60"], "answer": "7", "explain": "Subtract 5 from both sides: x = 12 − 5 = 7."},
+        {"level": 2, "q": "Solve for x: 3x − 4 = 11", "options": ["5", "7", "3", "15"], "answer": "5", "explain": "Add 4 to both sides: 3x = 15. Divide by 3: x = 5."},
+        {"level": 3, "q": "Solve for x: 5x − 2 = 3x + 6", "options": ["2", "4", "8", "−4"], "answer": "4", "explain": "Subtract 3x from both sides: 2x − 2 = 6. Add 2: 2x = 8. So x = 4."}
+      ]
+    },
+    {
+      "id": "probability",
+      "subject": "Mathematics",
+      "title": "Probability",
+      "prerequisites": ["fractions"],
+      "keywords": "probability chance likelihood likely unlikely coin toss dice die outcomes favourable events random impossible certain odds",
+      "keywords_hi": "प्रायिकता संभावना",
+      "simple": "Probability tells us how likely something is to happen. It is a number from 0 (impossible) to 1 (certain).",
+      "detailed": "Probability = favourable outcomes ÷ total possible outcomes, when all outcomes are equally likely. For a fair die, P(rolling a 4) = 1/6 and P(an even number) = 3/6 = 1/2. All outcomes together add up to 1, so P(not A) = 1 − P(A). For two independent events, multiply the probabilities: P(two heads in two coin tosses) = 1/2 × 1/2 = 1/4.",
+      "example": "A bag has 3 red and 2 blue balls. The probability of picking a red ball is 3/5.",
+      "tip": "Count the total outcomes first, then count the favourable ones.",
+      "hindi": "प्रायिकता बताती है कि कोई घटना होने की कितनी संभावना है। यह 0 (असंभव) से 1 (निश्चित) के बीच की संख्या होती है। प्रायिकता = अनुकूल परिणाम ÷ कुल परिणाम। सिक्का उछालने पर चित आने की प्रायिकता 1/2 है।",
+      "questions": [
+        {"level": 1, "q": "A fair coin is tossed once. What is the probability of getting heads?", "options": ["1", "1/2", "1/4", "2"], "answer": "1/2", "explain": "There are 2 equally likely outcomes and 1 of them is heads, so the probability is 1/2."},
+        {"level": 2, "q": "A bag has 3 red and 2 blue balls. What is the probability of picking a blue ball?", "options": ["3/5", "2/5", "1/2", "2/3"], "answer": "2/5", "explain": "There are 2 blue balls out of 5 in total, so P(blue) = 2/5."},
+        {"level": 3, "q": "Two fair coins are tossed together. What is the probability that both show heads?", "options": ["1/2", "1/4", "1/3", "3/4"], "answer": "1/4", "explain": "The tosses are independent, so multiply: 1/2 × 1/2 = 1/4."}
+      ]
+    },
+    {
+      "id": "photosynthesis",
+      "subject": "Science",
+      "title": "Photosynthesis",
+      "prerequisites": [],
+      "keywords": "photosynthesis plants make food chlorophyll chloroplast leaves sunlight glucose oxygen stomata carbon dioxide green plants",
+      "keywords_hi": "प्रकाश संश्लेषण क्लोरोफिल",
+      "simple": "Photosynthesis is how green plants make their own food using sunlight, water and carbon dioxide. They release oxygen in the process.",
+      "detailed": "Photosynthesis happens mainly in leaves, inside chloroplasts that contain the green pigment chlorophyll. Chlorophyll absorbs sunlight. Roots absorb water, and leaves take in carbon dioxide through tiny pores called stomata. The plant makes glucose (food) and releases oxygen. Equation: 6CO2 + 6H2O + light energy → C6H12O6 + 6O2.",
+      "example": "A plant kept in a dark cupboard for many days turns pale and weak because it cannot photosynthesise without light.",
+      "tip": "Remember inputs and outputs: Light, Water and CO2 go in; Glucose and Oxygen come out.",
+      "hindi": "प्रकाश संश्लेषण वह प्रक्रिया है जिसमें हरे पौधे सूर्य के प्रकाश, पानी और कार्बन डाइऑक्साइड से अपना भोजन (ग्लूकोज़) बनाते हैं और ऑक्सीजन छोड़ते हैं। यह क्रिया पत्तियों के क्लोरोफिल में होती है।",
+      "questions": [
+        {"level": 1, "q": "Which gas do plants release during photosynthesis?", "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"], "answer": "Oxygen", "explain": "Plants take in carbon dioxide and release oxygen."},
+        {"level": 2, "q": "Which pigment in leaves absorbs sunlight?", "options": ["Haemoglobin", "Chlorophyll", "Melanin", "Keratin"], "answer": "Chlorophyll", "explain": "Chlorophyll is the green pigment in chloroplasts that captures light energy."},
+        {"level": 3, "q": "Through which tiny pores do leaves take in carbon dioxide?", "options": ["Roots", "Stomata", "Veins", "Petals"], "answer": "Stomata", "explain": "Stomata are small pores, mostly on the underside of leaves, that let gases enter and leave."}
+      ]
+    },
+    {
+      "id": "water_cycle",
+      "subject": "Science",
+      "title": "The Water Cycle",
+      "prerequisites": [],
+      "keywords": "water cycle evaporation condensation precipitation collection rain clouds snow vapour transpiration groundwater rivers why does it rain how clouds form",
+      "keywords_hi": "जल चक्र वर्षा वाष्पीकरण",
+      "simple": "The water cycle is the endless movement of water between oceans, air and land: it evaporates, forms clouds, falls as rain and flows back.",
+      "detailed": "There are four main steps. Evaporation: the Sun heats water and it becomes vapour. Condensation: the vapour cools and forms tiny droplets, making clouds. Precipitation: water falls as rain, snow or hail. Collection: water flows in rivers, soaks into the ground as groundwater and returns to the sea. Plants also add vapour to the air through transpiration.",
+      "example": "Wet clothes dry in the Sun because the water evaporates from them into the air.",
+      "tip": "Remember E-C-P-C: Evaporation, Condensation, Precipitation, Collection.",
+      "hindi": "जल चक्र में पानी लगातार घूमता रहता है: सूर्य की गर्मी से वाष्पीकरण, ठंडा होकर संघनन (बादल), फिर वर्षा, और अंत में नदियों व भूजल के रूप में वापस समुद्र तक संग्रहण।",
+      "questions": [
+        {"level": 1, "q": "What is it called when water vapour cools and turns into tiny liquid droplets?", "options": ["Evaporation", "Condensation", "Precipitation", "Collection"], "answer": "Condensation", "explain": "Condensation is the change from gas (vapour) to liquid. It forms clouds."},
+        {"level": 2, "q": "Which process in the water cycle is driven mainly by heat from the Sun?", "options": ["Condensation", "Evaporation", "Precipitation", "Freezing"], "answer": "Evaporation", "explain": "Solar heat turns liquid water from oceans and rivers into water vapour."},
+        {"level": 3, "q": "The loss of water vapour from the leaves of plants is called…", "options": ["Transpiration", "Respiration", "Digestion", "Germination"], "answer": "Transpiration", "explain": "Plants lose water vapour through stomata in leaves. This is transpiration."}
+      ]
+    },
+    {
+      "id": "electricity_basics",
+      "subject": "Science",
+      "title": "Electricity Basics",
+      "prerequisites": ["linear_equations"],
+      "keywords": "electricity electric current voltage resistance ohm ohm's law circuit battery bulb series parallel ampere volt",
+      "keywords_hi": "विद्युत धारा ओम परिपथ",
+      "simple": "Electric current is the flow of charge through a closed circuit. A circuit needs a source (like a battery), wires and a load (like a bulb).",
+      "detailed": "Voltage (V) is the push that drives the current, current (I, measured in amperes) is the flow, and resistance (R, in ohms) opposes the flow. Ohm's law: V = I × R. In a series circuit there is only one path and the same current flows through every component. In a parallel circuit there are several paths, so if one bulb fails the others keep glowing. Home appliances are connected in parallel.",
+      "example": "A 6 V battery connected across a 3 Ω resistor gives a current I = 6 ÷ 3 = 2 A.",
+      "tip": "Use the V-I-R triangle: cover the quantity you want and read the other two.",
+      "hindi": "विद्युत धारा आवेश का प्रवाह है जो बंद परिपथ में बहती है। ओम का नियम: V = I × R, यानी वोल्टेज = धारा × प्रतिरोध। श्रेणी क्रम में एक ही मार्ग होता है, जबकि समांतर क्रम में कई मार्ग होते हैं; घरों में उपकरण समांतर क्रम में जुड़े होते हैं।",
+      "questions": [
+        {"level": 1, "q": "What is the SI unit of electric current?", "options": ["Volt", "Ampere", "Ohm", "Watt"], "answer": "Ampere", "explain": "Current is measured in amperes (A). Volt measures voltage and ohm measures resistance."},
+        {"level": 2, "q": "A 12 V battery is connected across a 4 Ω resistor. What current flows?", "options": ["3 A", "48 A", "8 A", "0.33 A"], "answer": "3 A", "explain": "By Ohm's law I = V ÷ R = 12 ÷ 4 = 3 A."},
+        {"level": 3, "q": "Why are household appliances connected in parallel?", "options": ["It uses less wire", "Each one works independently if another fails", "It increases the total resistance", "It lowers the current in every appliance"], "answer": "Each one works independently if another fails", "explain": "In a parallel circuit each appliance has its own path, so switching one off or a fault in one does not stop the others."}
+      ]
+    },
+    {
+      "id": "states_of_matter",
+      "subject": "Science",
+      "title": "States of Matter",
+      "prerequisites": [],
+      "keywords": "states of matter particles heated heat steam solid liquid gas melting freezing boiling evaporation condensation sublimation particles ice steam change of state",
+      "keywords_hi": "पदार्थ ठोस द्रव गैस",
+      "simple": "Matter mostly exists as a solid, liquid or gas. Particles are tightly packed in solids, close but moving in liquids, and far apart and fast in gases.",
+      "detailed": "Solids have a fixed shape and volume. Liquids have a fixed volume but take the shape of their container. Gases have neither a fixed shape nor a fixed volume and can be compressed. Changes of state: melting (solid to liquid), freezing (liquid to solid), boiling or evaporation (liquid to gas), condensation (gas to liquid) and sublimation (solid directly to gas, such as camphor). Heat gives particles energy, and the temperature stays constant while a substance changes state.",
+      "example": "Ice melts into water at 0 °C, and water boils into steam at 100 °C at normal atmospheric pressure.",
+      "tip": "More heat means particles move faster and spread further apart.",
+      "hindi": "पदार्थ मुख्यतः ठोस, द्रव और गैस अवस्था में होता है। ठोस का आकार और आयतन निश्चित होता है, द्रव का आयतन निश्चित पर आकार बर्तन जैसा होता है, और गैस का दोनों अनिश्चित होते हैं। बर्फ़ 0 °C पर पिघलती है और पानी 100 °C पर उबलता है।",
+      "questions": [
+        {"level": 1, "q": "Which state of matter has a fixed shape and a fixed volume?", "options": ["Solid", "Liquid", "Gas", "None of them"], "answer": "Solid", "explain": "In a solid the particles are tightly packed in fixed positions."},
+        {"level": 2, "q": "What is the change of a solid directly into a gas called?", "options": ["Melting", "Sublimation", "Condensation", "Freezing"], "answer": "Sublimation", "explain": "Sublimation skips the liquid stage. Camphor and dry ice are examples."},
+        {"level": 3, "q": "At what temperature does pure water boil at normal atmospheric pressure?", "options": ["0 °C", "50 °C", "100 °C", "212 °C"], "answer": "100 °C", "explain": "Water boils at 100 °C (which is 212 °F) at sea level pressure."}
+      ]
+    },
+    {
+      "id": "what_is_ai",
+      "subject": "AI & Computing",
+      "title": "What is Artificial Intelligence?",
+      "prerequisites": [],
+      "keywords": "artificial intelligence ai machines think face unlock recognition what is ai history applications narrow ai general ai bias ethics examples of ai daily life responsible ai dangerous",
+      "keywords_hi": "कृत्रिम बुद्धिमत्ता",
+      "simple": "Artificial Intelligence (AI) is when computers do tasks that normally need human intelligence, like understanding speech, recognising pictures or making decisions.",
+      "detailed": "The field of AI was founded at the Dartmouth workshop in 1956. Today most AI is 'narrow AI': it does one task well, like recommending videos, translating text or spotting diseases in X-rays. General AI that can do any human task does not exist yet. AI systems learn patterns from data. Real-world uses include healthcare, farming (crop disease detection), education, banking fraud detection and self-driving research. AI also raises issues such as bias, privacy and changes to jobs, so it must be used responsibly.",
+      "example": "Google Maps predicting traffic, or a phone unlocking with your face, are everyday uses of AI.",
+      "tip": "AI = data + algorithms + computing power.",
+      "hindi": "कृत्रिम बुद्धिमत्ता (AI) का मतलब है कंप्यूटरों से ऐसे काम करवाना जिनके लिए सामान्यतः मानव बुद्धि चाहिए, जैसे बोली समझना, तस्वीरें पहचानना और निर्णय लेना। आज का AI किसी एक काम में माहिर होता है।",
+      "questions": [
+        {"level": 1, "q": "Which of these is an everyday example of AI?", "options": ["A calculator adding two numbers", "A voice assistant answering questions", "A paper map", "A table fan"], "answer": "A voice assistant answering questions", "explain": "Voice assistants use speech recognition and language understanding, which are AI techniques."},
+        {"level": 2, "q": "What kind of AI exists today?", "options": ["General AI that can do any task", "Narrow AI built for specific tasks", "Conscious AI", "AI that needs no data"], "answer": "Narrow AI built for specific tasks", "explain": "Today's systems are narrow AI. They are strong at one task but are not generally intelligent."},
+        {"level": 3, "q": "Which of these is a major concern when using AI responsibly?", "options": ["Bias in the data", "Too much sunlight", "Paper shortage", "Low phone battery"], "answer": "Bias in the data", "explain": "If training data is biased, the AI's decisions can be unfair. Responsible AI needs fair data and human oversight."}
+      ]
+    },
+    {
+      "id": "machine_learning",
+      "subject": "AI & Computing",
+      "title": "Machine Learning",
+      "prerequisites": ["what_is_ai"],
+      "keywords": "machine learning ml supervised unsupervised reinforcement learning training data labels model overfitting accuracy dataset train test split learn from data",
+      "keywords_hi": "मशीन लर्निंग",
+      "simple": "Machine Learning (ML) is a way of teaching computers to learn from examples instead of giving them step-by-step rules.",
+      "detailed": "In supervised learning the model learns from labelled examples (photos tagged 'cat' or 'dog') and predicts labels for new data. In unsupervised learning there are no labels and the model finds groups or patterns itself, like grouping similar customers. In reinforcement learning an agent learns by trial and error using rewards. The usual steps are: collect data, clean it, split it into training and test sets, train a model, evaluate it (for example with accuracy) and improve it. Overfitting happens when a model memorises the training data and performs badly on new data.",
+      "example": "An email spam filter learns from thousands of emails marked 'spam' or 'not spam' and then flags new spam on its own.",
+      "tip": "More good-quality data usually beats a fancier algorithm.",
+      "hindi": "मशीन लर्निंग में कंप्यूटर को नियम लिखकर देने की जगह उदाहरणों (डेटा) से सीखना सिखाया जाता है। इसके तीन प्रकार हैं: सुपरवाइज़्ड, अनसुपरवाइज़्ड और रीइनफ़ोर्समेंट लर्निंग।",
+      "questions": [
+        {"level": 1, "q": "In machine learning, computers mainly learn from…", "options": ["Examples (data)", "Only fixed rules", "Magic", "Batteries"], "answer": "Examples (data)", "explain": "ML models find patterns in data instead of following hand-written rules."},
+        {"level": 2, "q": "Training a model using labelled examples is called…", "options": ["Unsupervised learning", "Supervised learning", "Reinforcement learning", "Data deletion"], "answer": "Supervised learning", "explain": "In supervised learning every training example comes with the correct answer (label)."},
+        {"level": 3, "q": "A model that performs very well on training data but poorly on new data is…", "options": ["Underfitting", "Overfitting", "Well generalised", "Normalised"], "answer": "Overfitting", "explain": "Overfitting means the model memorised the training data instead of learning general patterns."}
+      ]
+    },
+    {
+      "id": "neural_networks",
+      "subject": "AI & Computing",
+      "title": "Neural Networks",
+      "prerequisites": ["machine_learning"],
+      "keywords": "neural network neurons layers weights activation function backpropagation gradient descent deep learning hidden layer cnn rnn transformer deep neural",
+      "keywords_hi": "न्यूरल नेटवर्क",
+      "simple": "A neural network is a computer model inspired by the brain. It has layers of connected 'neurons' that pass numbers to each other to learn patterns.",
+      "detailed": "A network has an input layer, one or more hidden layers and an output layer. Each connection has a weight, and each neuron adds up its weighted inputs and applies an activation function such as ReLU. During training the network compares its prediction with the correct answer, measures the error (loss) and adjusts the weights using backpropagation and gradient descent. Deep learning means neural networks with many hidden layers. CNNs are used for images, while RNNs and Transformers are used for text and sequences.",
+      "example": "A neural network trained on thousands of handwritten digits learns to read a new digit that you write.",
+      "tip": "Think: input, then hidden layers, then output. Learning means adjusting the weights.",
+      "hindi": "न्यूरल नेटवर्क मानव मस्तिष्क से प्रेरित एक कंप्यूटर मॉडल है, जिसमें इनपुट, हिडन और आउटपुट परतों में जुड़े 'न्यूरॉन' होते हैं। सीखने का मतलब है भार (weights) को बार-बार समायोजित करना। कई हिडन परतों वाले नेटवर्क को डीप लर्निंग कहते हैं।",
+      "questions": [
+        {"level": 1, "q": "A neural network is inspired by the…", "options": ["Human brain", "Car engine", "Solar system", "Calculator"], "answer": "Human brain", "explain": "Artificial neurons are loosely modelled on the neurons in the brain."},
+        {"level": 2, "q": "What gets adjusted while a neural network is learning?", "options": ["Weights", "Screen brightness", "Wires", "Keyboard keys"], "answer": "Weights", "explain": "Training changes the weights of the connections to reduce the error."},
+        {"level": 3, "q": "'Deep learning' refers to neural networks with…", "options": ["Only one neuron", "Many hidden layers", "No data", "No output layer"], "answer": "Many hidden layers", "explain": "The 'deep' in deep learning means many hidden layers."}
+      ]
+    },
+    {
+      "id": "nlp",
+      "subject": "AI & Computing",
+      "title": "Natural Language Processing",
+      "prerequisites": ["machine_learning"],
+      "keywords": "nlp natural language processing chatgpt gpt translate languages read human words chatbot tokenization tokenisation stop words stemming lemmatization tf-idf embeddings sentiment analysis translation intent language understanding text",
+      "keywords_hi": "भाषा संसाधन",
+      "simple": "Natural Language Processing (NLP) lets computers understand, work with and generate human language, such as English or Hindi.",
+      "detailed": "Common NLP steps are tokenisation (splitting text into words), removing stop words, stemming or lemmatisation (reducing words to their root) and converting text into numbers, for example with TF-IDF or word embeddings. Applications include chatbots, translation, sentiment analysis, spam detection and voice assistants. Modern systems use Transformer models that read the whole sentence with attention. Chatbots often detect the user's intent first and then retrieve or generate a reply.",
+      "example": "When you type a question to a chatbot and it replies in Hindi, NLP is understanding your words and creating the response.",
+      "tip": "NLP = Language + Computers. First the text becomes numbers, then the model finds patterns.",
+      "hindi": "प्राकृतिक भाषा संसाधन (NLP) कंप्यूटरों को इंसानी भाषा (हिंदी, अंग्रेज़ी आदि) समझने और बनाने में सक्षम बनाता है। चैटबॉट, अनुवाद और भावना-विश्लेषण इसके उपयोग हैं।",
+      "questions": [
+        {"level": 1, "q": "What does NLP stand for?", "options": ["Natural Language Processing", "New Learning Process", "Neural Link Protocol", "Network Logic Program"], "answer": "Natural Language Processing", "explain": "NLP is the branch of AI that deals with human language."},
+        {"level": 2, "q": "Splitting a sentence into separate words is called…", "options": ["Tokenisation", "Compilation", "Encryption", "Rendering"], "answer": "Tokenisation", "explain": "Tokenisation breaks text into tokens, usually words, so a computer can process them."},
+        {"level": 3, "q": "Which technique turns text into numbers based on how important a word is in a document?", "options": ["TF-IDF", "JPEG", "HTTP", "RGB"], "answer": "TF-IDF", "explain": "TF-IDF (term frequency – inverse document frequency) gives higher weight to words that are frequent in a document but rare overall."}
+      ]
+    }
+  ]
+}

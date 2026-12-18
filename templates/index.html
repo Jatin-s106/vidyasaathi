@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4f46e5">
+  <title>VidyaSaathi · Free AI Study Buddy</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo">📘</div>
+      <div>
+        <h1>VidyaSaathi</h1>
+        <p>Free AI study buddy · SDG 4</p>
+      </div>
+    </div>
+    <div class="lang" role="group" aria-label="Reply language">
+      <button id="lang-en" class="on">EN</button>
+      <button id="lang-hi">हिं</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- CHAT -->
+    <section id="tab-chat" class="tab active">
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <div id="chips" class="chips"></div>
+      <form id="chat-form" class="composer" autocomplete="off">
+        <input id="chat-input" type="text" placeholder="Ask anything… e.g. How do plants make food?" maxlength="300" aria-label="Your question">
+        <button type="submit" aria-label="Send">➤</button>
+      </form>
+    </section>
+
+    <!-- PRACTICE -->
+    <section id="tab-practice" class="tab">
+      <h2>Practice</h2>
+      <p class="muted">Questions adapt to you: they get harder as you improve.</p>
+      <div id="practice-topics" class="pill-row"></div>
+      <div id="practice-card"></div>
+    </section>
+
+    <!-- PROGRESS -->
+    <section id="tab-progress" class="tab">
+      <h2>My Progress</h2>
+      <div id="progress-body"></div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section id="tab-library" class="tab">
+      <h2>Topic Library</h2>
+      <p class="muted">Tap a topic to start learning.</p>
+      <div id="library-body"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Sections">
+    <button data-tab="chat" class="active"><span>💬</span>Tutor</button>
+    <button data-tab="practice"><span>📝</span>Practice</button>
+    <button data-tab="progress"><span>📊</span>Progress</button>
+    <button data-tab="library"><span>📚</span>Library</button>
+  </nav>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

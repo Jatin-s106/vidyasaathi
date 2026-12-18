@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SDG 4 · VidyaSaathi · Capstone Project Report</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  @page :first { margin: 0; }
+  :root{ --indigo:#4f46e5; --indigo-d:#312e81; --violet:#7c3aed; --teal:#0d9488; --ink:#1e1b4b; --muted:#5b6070; --line:#e3e6ef; --soft:#f4f5fb; }
+  *{ box-sizing:border-box; }
+  html{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body{ font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans","FreeSans",sans-serif; color:var(--ink); font-size:10.6pt; line-height:1.55; margin:0; }
+  a{ color:var(--indigo); text-decoration:none; }
+  h1,h2,h3,h4{ margin:0; line-height:1.2; }
+  p{ margin:0 0 8pt; }
+  ul,ol{ margin:0 0 8pt; padding-left:18pt; }
+  li{ margin-bottom:3pt; }
+  small{ color:var(--muted); }
+
+  /* cover */
+  .cover{ height:297mm; width:210mm; background:linear-gradient(150deg,#312e81 0%,#4f46e5 55%,#7c3aed 100%); color:#fff; padding:26mm 20mm 18mm; position:relative; page-break-after:always; overflow:hidden; }
+  .cover:before{ content:""; position:absolute; right:-60mm; top:-40mm; width:150mm; height:150mm; border-radius:50%; background:#ffffff14; }
+  .cover:after{ content:""; position:absolute; left:-40mm; bottom:-50mm; width:120mm; height:120mm; border-radius:50%; background:#ffffff10; }
+  .tag{ display:inline-block; background:#ffffff26; border:1px solid #ffffff55; border-radius:99px; padding:4pt 12pt; font-size:10pt; letter-spacing:.04em; }
+  .cover h1{ font-size:44pt; margin:22mm 0 4mm; letter-spacing:-.01em; position:relative; }
+  .cover .sub{ font-size:16pt; opacity:.95; max-width:150mm; position:relative; }
+  .cover .logo{ font-size:34pt; position:absolute; right:22mm; top:28mm; z-index:2; }
+  .meta{ position:absolute; left:20mm; right:20mm; bottom:18mm; z-index:2; background:#ffffff1f; border:1px solid #ffffff44; border-radius:14pt; padding:12pt 16pt; }
+  .meta table{ width:100%; border-collapse:collapse; font-size:10.5pt; }
+  .meta td{ padding:3pt 0; vertical-align:top; }
+  .meta td:first-child{ width:38mm; opacity:.8; }
+  .cover .stats{ display:flex; gap:10pt; margin-top:16mm; position:relative; z-index:2; }
+  .cover .stat{ background:#ffffff1f; border:1px solid #ffffff3a; border-radius:12pt; padding:9pt 12pt; flex:1; }
+  .cover .stat b{ display:block; font-size:19pt; }
+  .cover .stat span{ font-size:9pt; opacity:.85; }
+
+  /* sections */
+  .sec{ margin-top:10pt; }
+  .sec h2{ font-size:18pt; color:var(--indigo-d); border-bottom:2.5pt solid var(--indigo); padding-bottom:5pt; margin:16pt 0 10pt; display:flex; align-items:center; gap:9pt; break-after:avoid; }
+  .sec h2 .n{ background:var(--indigo); color:#fff; border-radius:8pt; min-width:24pt; height:24pt; display:inline-grid; place-items:center; font-size:12pt; padding:0 6pt; }
+  h3{ font-size:12.5pt; color:var(--indigo); margin:12pt 0 5pt; break-after:avoid; }
+  .card{ background:var(--soft); border:1px solid var(--line); border-radius:10pt; padding:10pt 13pt; margin:8pt 0; break-inside:avoid; }
+  .card.hl{ background:#eef2ff; border-color:#c7d2fe; }
+  .card.warn{ background:#fffbeb; border-color:#fde68a; }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:10pt; }
+  .grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:10pt; }
+  .kpi{ background:#fff; border:1px solid var(--line); border-radius:10pt; padding:9pt 10pt; text-align:center; break-inside:avoid; }
+  .kpi b{ display:block; font-size:19pt; color:var(--indigo); }
+  .kpi span{ font-size:8.8pt; color:var(--muted); }
+  table.t{ width:100%; border-collapse:collapse; font-size:9.8pt; margin:6pt 0 10pt; break-inside:auto; }
+  table.t th{ background:var(--indigo-d); color:#fff; text-align:left; padding:6pt 8pt; font-weight:600; }
+  table.t td{ border-bottom:1px solid var(--line); padding:6pt 8pt; vertical-align:top; }
+  table.t tr:nth-child(even) td{ background:#fafbff; }
+  table.t tr{ break-inside:avoid; }
+  .feat{ display:grid; grid-template-columns:1fr 1fr; gap:9pt; }
+  .feat .f{ border:1px solid var(--line); border-left:4pt solid var(--indigo); border-radius:9pt; padding:8pt 11pt; background:#fff; break-inside:avoid; }
+  .feat .f b{ display:block; color:var(--indigo-d); margin-bottom:2pt; }
+  .feat .f p{ margin:0; font-size:9.9pt; }
+  .qa{ border-left:4pt solid var(--teal); background:#f0fdfa; padding:7pt 12pt; border-radius:0 9pt 9pt 0; margin:6pt 0; break-inside:avoid; }
+  .qa b{ color:#0f766e; }
+  .quote{ font-style:italic; color:#374151; }
+
+  /* screenshots */
+  .shots{ display:grid; grid-template-columns:repeat(4,1fr); gap:10pt; margin:8pt 0 4pt; }
+  figure{ margin:0; break-inside:avoid; text-align:center; }
+  figure img{ width:100%; border:1px solid #cfd3e6; border-radius:9pt; box-shadow:0 2pt 6pt #1e1b4b22; display:block; }
+  figcaption{ font-size:8.8pt; color:var(--muted); margin-top:4pt; line-height:1.35; }
+  figcaption b{ color:var(--indigo-d); }
+  figure.wide{ margin:8pt 0; }
+  pre{ background:#0f172a; color:#e2e8f0; border-radius:9pt; padding:9pt 12pt; font-size:8.3pt; line-height:1.45; white-space:pre-wrap; margin:6pt 0 10pt; break-inside:avoid; font-family:"DejaVu Sans Mono","Consolas",monospace; }
+  code{ background:#eef0f8; border-radius:4pt; padding:0 3pt; font-size:9.3pt; font-family:"DejaVu Sans Mono","Consolas",monospace; }
+  .bar{ height:13pt; background:#e5e7eb; border-radius:99pt; overflow:hidden; }
+  .bar i{ display:block; height:100%; background:linear-gradient(90deg,var(--teal),var(--indigo)); }
+  .brow{ display:grid; grid-template-columns:62mm 1fr 14mm; gap:8pt; align-items:center; margin:5pt 0; font-size:9.8pt; }
+  .pagebreak{ break-before:page; }
+  .nobreak{ break-inside:avoid; }
+  .contents li{ margin-bottom:2pt; }
+  .url{ word-break:break-all; font-size:9.3pt; }
+</style>
+</head>
+<body>
+
+<!-- =================== COVER =================== -->
+<section class="cover">
+  <span class="tag">ARTIFICIAL INTELLIGENCE · FINAL PROJECT · CAPSTONE</span>
+  <div class="logo">📘</div>
+  <h1>VidyaSaathi</h1>
+  <p class="sub">A free, bilingual AI study buddy that gives every student a personal tutor — built for <b>SDG 4: Quality Education</b>.</p>
+
+  <div class="stats">
+    <div class="stat"><b>12</b><span>topics across Maths, Science &amp; AI</span></div>
+    <div class="stat"><b>36</b><span>adaptive quiz questions</span></div>
+    <div class="stat"><b>2</b><span>languages: English + हिंदी</span></div>
+    <div class="stat"><b>18</b><span>automated tests passing</span></div>
+  </div>
+
+  <div class="meta">
+    <table>
+      <tr><td>Student name</td><td><b>__NAME__</b></td></tr>
+      <tr><td>Program</td><td>AI Program · Lenovo × Bharat Cares (Skill India)</td></tr>
+      <tr><td>Selected SDG</td><td>Goal 4 — Quality Education</td></tr>
+      <tr><td>Submission date</td><td>__DATE__</td></tr>
+      <tr><td>GitHub repository</td><td>__GITHUB__</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- =================== CONTENTS =================== -->
+<section class="sec">
+  <h2 style="margin-top:0"><span class="n">☰</span>Contents</h2>
+  <ol class="contents">
+    <li><b>Selected SDG and Reason for Selection</b></li>
+    <li><b>Problem Statement</b></li>
+    <li><b>Proposed Solution</b> (how the system works, who uses it)</li>
+    <li><b>Project Features</b></li>
+    <li><b>Technology Stack</b></li>
+    <li><b>Project Screenshots (Proof of Work)</b></li>
+    <li><b>Open Source Repository</b></li>
+    <li><b>Future Scope</b></li>
+    <li>Appendix A — Testing and Evaluation</li>
+    <li>Appendix B — Responsible AI, Privacy and Limitations</li>
+    <li>Appendix C — Sources</li>
+  </ol>
+
+  <div class="card hl">
+    <b>Project at a glance.</b> VidyaSaathi is an AI-powered tutor chatbot with adaptive practice and a progress dashboard.
+    A student asks a question in English or हिंदी; natural-language processing (TF-IDF retrieval) understands the topic and explains it simply,
+    with an example, a memory tip or a detailed version. A learner model then tracks mastery of every topic, chooses
+    Easy / Medium / Challenge questions to match the student, and recommends what to study next — respecting
+    prerequisites. It runs on a phone or a school computer, needs no login, uses no paid API, and keeps learner data private.
+  </div>
+
+  <!-- ============ 1 ============ -->
+  <h2><span class="n">1</span>Selected SDG and Reason for Selection</h2>
+  <h3>Which SDG did I select?</h3>
+  <p><b>UN Sustainable Development Goal 4 — Quality Education</b>: “ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.”</p>
+  <h3>What does this SDG focus on?</h3>
+  <ul>
+    <li><b>Target 4.1</b> — by 2030 all girls and boys complete free, equitable and <i>quality</i> primary and secondary education that leads to relevant and effective learning outcomes.</li>
+    <li><b>Target 4.5</b> — eliminate gender disparities and ensure equal access to all levels of education for the vulnerable.</li>
+    <li>The key idea is that <b>being in school is not enough — children must actually learn</b>.</li>
+  </ul>
+  <h3>Why is this issue important?</h3>
+  <ul>
+    <li>Education is the key that lets people break the cycle of poverty and helps achieve many other SDGs.</li>
+    <li>Globally, <b>273 million children and young people are still out of school</b> (UN SDG Report 2026), and learning levels in reading and mathematics remain alarmingly low.</li>
+    <li>India has nearly universal enrolment (above 95% for about 20 years, ASER 2024), so the biggest remaining gap is <b>learning quality and personal support</b> — exactly where AI can help at almost zero cost per student.</li>
+  </ul>
+  <div class="card">
+    <b>Why I chose it.</b> As a student in an AI program I wanted to build something that helps people like me. The most valuable thing a good tutor gives is
+    <i>instant, patient, personalised help</i> — and that is something AI can now deliver to millions of students for free.
+  </div>
+
+  <!-- ============ 2 ============ -->
+  <h2><span class="n">2</span>Problem Statement</h2>
+  <div class="card hl">
+    <b>In one line:</b> Students in government schools and low-income homes in India do not have affordable, personalised, on-demand help — so they cannot clear doubts,
+    do not know what to study next, and fall further behind each year.
+  </div>
+
+  <h3>What is the problem?</h3>
+  <p>A single teacher often handles a large class, so each student gets little individual feedback. Students who miss a basic concept (for example fractions) keep falling behind because the next topics (percentages, algebra, probability) build on it — and nobody tells them what to revise. Families who can afford it buy private tuition; others have no alternative. Existing free learning apps are mostly English-only, need a fast internet connection, or do not adapt to the learner.</p>
+
+  <h3>Where does this problem exist?</h3>
+  <p>Across India, most strongly in <b>rural areas and government schools</b>: government schools teach <b>about 66% of rural students</b> (NSS 2025) and ASER surveys 600+ rural districts every two years.</p>
+
+  <h3>Who is affected?</h3>
+  <ul>
+    <li>Students of upper-primary and secondary classes in government schools and first-generation learners.</li>
+    <li>Parents who cannot pay for coaching, and teachers with large classes and no tool for personal feedback.</li>
+    <li>Girls in particular: survey data shows a higher share of boys than girls in private coaching.</li>
+  </ul>
+
+  <h3>Why is it serious? (evidence)</h3>
+  <div class="grid3">
+    <div class="kpi"><b>23.4%</b><span>of Std III children in rural government schools can read a Std II-level text (ASER 2024)</span></div>
+    <div class="kpi"><b>44.8%</b><span>of Std V children in rural government schools can read a Std II-level text (ASER 2024)</span></div>
+    <div class="kpi"><b>27%</b><span>of Indian students pay for private coaching — about ₹2,409 per student per year on average (NSS CMS 2025)</span></div>
+  </div>
+  <p style="margin-top:8pt">Basic learning is weak even though enrolment is above 95%, and families fill the gap with paid coaching (₹1,793 a year in rural areas, ₹3,988 in urban areas on average). Free, personalised help is the missing piece.</p>
+
+  <h3>What could happen if it is not solved?</h3>
+  <ul>
+    <li>Learning gaps <b>compound</b>: a student who never learned fractions struggles with algebra, science and later with technology skills.</li>
+    <li>Higher drop-out, weaker job prospects and a <b>widening gap</b> between children who can pay for help and those who cannot.</li>
+    <li>A new <b>“AI divide”</b>: children without access to AI tools fall behind peers who have them, and India under-uses its young population.</li>
+  </ul>
+
+  <!-- ============ 3 ============ -->
+  <h2><span class="n">3</span>Proposed Solution</h2>
+  <h3>What is the project?</h3>
+  <p><b>VidyaSaathi</b> (“Vidya” = knowledge, “Saathi” = companion) is a web-based AI tutor. It combines a <b>chatbot</b> that explains concepts, an <b>adaptive quiz engine</b> that adjusts difficulty, and a <b>progress dashboard</b> that shows what the student has mastered and what to study next. Content covers Mathematics, Science and AI &amp; Computing (12 topics), with Hindi explanations.</p>
+
+  <h3>How does the system work?</h3>
+  <div class="nobreak">
+  <svg viewBox="0 0 740 310" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, system-ui, sans-serif" font-size="12">
+    <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4f46e5"/></marker></defs>
+    <rect x="10" y="105" width="150" height="90" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="85" y="132" text-anchor="middle" font-weight="700" fill="#312e81">Student</text>
+    <text x="85" y="150" text-anchor="middle" fill="#312e81">Browser UI (mobile-first)</text>
+    <text x="85" y="168" text-anchor="middle" fill="#5b6070" font-size="10.5">Chat · Practice · Progress · Library</text>
+
+    <rect x="200" y="105" width="140" height="90" rx="12" fill="#fff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="270" y="132" text-anchor="middle" font-weight="700" fill="#312e81">Flask REST API</text>
+    <text x="270" y="152" text-anchor="middle" fill="#5b6070" font-size="10.5">/api/chat  /api/quiz</text>
+    <text x="270" y="168" text-anchor="middle" fill="#5b6070" font-size="10.5">/api/answer  /api/progress</text>
+
+    <rect x="395" y="15" width="165" height="72" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+    <text x="477" y="41" text-anchor="middle" font-weight="700" fill="#0f766e">1 · Intent + context</text>
+    <text x="477" y="59" text-anchor="middle" fill="#5b6070" font-size="10.5">greeting · quiz · example</text>
+    <text x="477" y="73" text-anchor="middle" fill="#5b6070" font-size="10.5">remembers last topic</text>
+
+    <rect x="395" y="119" width="165" height="72" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+    <text x="477" y="145" text-anchor="middle" font-weight="700" fill="#0f766e">2 · NLP retriever</text>
+    <text x="477" y="163" text-anchor="middle" fill="#5b6070" font-size="10.5">TF-IDF + cosine similarity</text>
+    <text x="477" y="177" text-anchor="middle" fill="#5b6070" font-size="10.5">English + Devanagari tokens</text>
+
+    <rect x="395" y="223" width="165" height="72" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+    <text x="477" y="249" text-anchor="middle" font-weight="700" fill="#0f766e">3 · Adaptive engine</text>
+    <text x="477" y="267" text-anchor="middle" fill="#5b6070" font-size="10.5">mastery · difficulty</text>
+    <text x="477" y="281" text-anchor="middle" fill="#5b6070" font-size="10.5">next-topic recommendation</text>
+
+    <rect x="610" y="119" width="120" height="72" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="670" y="145" text-anchor="middle" font-weight="700" fill="#92400e">Knowledge base</text>
+    <text x="670" y="163" text-anchor="middle" fill="#5b6070" font-size="10.5">12 topics · 36 MCQs</text>
+    <text x="670" y="177" text-anchor="middle" fill="#5b6070" font-size="10.5">English + हिंदी</text>
+
+    <rect x="610" y="223" width="120" height="72" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="670" y="249" text-anchor="middle" font-weight="700" fill="#92400e">SQLite</text>
+    <text x="670" y="267" text-anchor="middle" fill="#5b6070" font-size="10.5">profile · mastery</text>
+    <text x="670" y="281" text-anchor="middle" fill="#5b6070" font-size="10.5">history · XP · streak</text>
+
+    <line x1="160" y1="150" x2="198" y2="150" stroke="#4f46e5" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="198" y1="162" x2="160" y2="162" stroke="#4f46e5" stroke-width="2" marker-end="url(#ar)"/>
+    <polyline points="340,150 367,150" fill="none" stroke="#4f46e5" stroke-width="2"/>
+    <polyline points="367,51 367,259" fill="none" stroke="#4f46e5" stroke-width="2"/>
+    <line x1="367" y1="51" x2="393" y2="51" stroke="#4f46e5" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="367" y1="155" x2="393" y2="155" stroke="#4f46e5" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="367" y1="259" x2="393" y2="259" stroke="#4f46e5" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="560" y1="155" x2="608" y2="155" stroke="#f59e0b" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="560" y1="259" x2="608" y2="259" stroke="#f59e0b" stroke-width="2" marker-end="url(#ar)"/>
+    <line x1="608" y1="236" x2="560" y2="236" stroke="#f59e0b" stroke-width="2" marker-end="url(#ar)"/>
+    <text x="370" y="302" text-anchor="middle" fill="#5b6070" font-size="10.5">Figure 1 — System architecture</text>
+  </svg>
+  </div>
+  <ol>
+    <li><b>Ask.</b> The student types a question (English or हिंदी) or taps a suggestion chip.</li>
+    <li><b>Understand.</b> Intent rules detect what is wanted (explain, quiz, example, progress…). The retriever converts the text to a TF-IDF vector and finds the most similar topic with cosine similarity; if the match is weak, the bot says it is unsure and offers close topics instead of guessing.</li>
+    <li><b>Teach.</b> The tutor replies with a simple explanation + example, or a detailed version, memory tip or Hindi explanation. Follow-ups such as “give an example” use the remembered topic.</li>
+    <li><b>Practise.</b> The adaptive engine picks a question at the right difficulty. The answer is checked on the server (answers are never sent to the browser in advance), feedback with an explanation is shown, and mastery is updated.</li>
+    <li><b>Guide.</b> The dashboard shows level, XP, streak and per-topic mastery, and recommends the next topic — only after its prerequisites are understood.</li>
+  </ol>
+
+  <h3>How does it help solve the problem?</h3>
+  <table class="t">
+    <tr><th style="width:38%">Problem</th><th>How VidyaSaathi addresses it</th></tr>
+    <tr><td>Doubts remain unanswered; no personal teacher</td><td>24×7 instant explanations with examples, memory tips and a detailed mode.</td></tr>
+    <tr><td>Private coaching is costly (≈ ₹2,409 a year on average)</td><td>Completely free and open source (MIT licence); no paid AI API.</td></tr>
+    <tr><td>English-only content</td><td>One-tap Hindi explanations; Devanagari questions are understood.</td></tr>
+    <tr><td>“One size fits all” lessons</td><td>Adaptive difficulty from a per-topic mastery score.</td></tr>
+    <tr><td>Students do not know what to revise</td><td>Prerequisite-aware recommendations (e.g. Fractions before Percentages).</td></tr>
+    <tr><td>Low motivation</td><td>XP, levels, day streaks, badges and instant feedback.</td></tr>
+    <tr><td>Poor internet / privacy worries</td><td>Lightweight pages, no external calls, no login; data stays in a local SQLite file.</td></tr>
+  </table>
+
+  <h3>Who will use the application?</h3>
+  <div class="grid2">
+    <div class="card"><b>Primary users</b><br>Students of upper-primary and secondary classes (content currently at Class 6–10 foundation level), especially in government schools and low-income homes.</div>
+    <div class="card"><b>Supporting users</b><br>Teachers and NGOs running remedial classes or computer labs, parents who want to see progress, and any self-learner curious about AI.</div>
+  </div>
+
+  <!-- ============ 4 ============ -->
+  <h2><span class="n">4</span>Project Features</h2>
+  <div class="feat">
+    <div class="f"><b>💬 AI chatbot tutor</b><p>Ask in plain language. The NLP retriever matches the question to the right topic and returns a short, friendly explanation plus a real-life example.</p></div>
+    <div class="f"><b>🌐 English + हिंदी</b><p>One tap switches explanations to Hindi. Questions typed in Devanagari (e.g. “प्रकाश संश्लेषण क्या है”) are understood too.</p></div>
+    <div class="f"><b>🧠 Context-aware follow-ups</b><p>The bot remembers the last topic, so “give an example”, “explain in detail”, “memory tip” or “हिंदी में बताओ” work without repeating the topic name.</p></div>
+    <div class="f"><b>📝 Adaptive practice</b><p>36 multiple-choice questions on three difficulty levels. Easy → Medium → Challenge as the mastery score rises; options are shuffled every time.</p></div>
+    <div class="f"><b>✅ Instant feedback</b><p>Right and wrong answers are highlighted with a clear explanation, XP earned and the new mastery percentage — learning from mistakes.</p></div>
+    <div class="f"><b>🎯 Smart recommendations</b><p>Suggests what to learn next, starting topics already begun and never skipping a weak prerequisite.</p></div>
+    <div class="f"><b>📊 Progress dashboard</b><p>Level, XP, day streak, accuracy, per-topic mastery bars grouped by subject, and “mastered” status at 70%.</p></div>
+    <div class="f"><b>🏅 Gamification</b><p>Badges (First Step, Explorer, Topic Master, On Fire, Dedicated) keep learners motivated without feeling like a game.</p></div>
+    <div class="f"><b>📚 Topic library</b><p>12 topics in Mathematics, Science and AI &amp; Computing; tap a card to start learning instantly.</p></div>
+    <div class="f"><b>🔒 Private &amp; lightweight</b><p>No sign-up, no tracking, no external API. Works on slow networks and old phones; data stays in a local database.</p></div>
+    <div class="f"><b>🛡️ Responsible AI</b><p>Answers come from a curated knowledge base. When unsure the bot says so and suggests topics instead of inventing an answer.</p></div>
+    <div class="f"><b>🧪 Tested &amp; measured</b><p>18 automated tests and a published evaluation of topic matching, including honest weaknesses (see Appendix A).</p></div>
+  </div>
+
+  <h3>How adaptivity works (formulae)</h3>
+  <div class="card">
+    <p><b>Mastery</b> <code>m</code> (0 to 1) is stored for each topic. After a <b>correct</b> answer: <code>m ← m + α·(1 − m)</code> with <code>α = 0.30 / 0.35 / 0.40</code> for Easy / Medium / Challenge (harder questions earn more). After a <b>wrong</b> answer: <code>m ← 0.75·m</code>.</p>
+    <p><b>Difficulty</b> = Easy if <code>m &lt; 0.35</code>, Medium if <code>m &lt; 0.65</code>, otherwise Challenge. A topic is <b>mastered</b> at <code>m ≥ 0.70</code>. The engine avoids recently asked questions but never jumps more than one level from what the student is ready for.</p>
+    <p style="margin:0"><b>Recommendation</b> = among unmastered topics whose prerequisites are at least 50% mastered, choose topics already started first, then the lowest mastery.</p>
+  </div>
+
+  <!-- ============ 5 ============ -->
+  <h2><span class="n">5</span>Technology Stack</h2>
+  <table class="t">
+    <tr><th style="width:24%">Layer</th><th style="width:30%">Technology</th><th>Why it was chosen</th></tr>
+    <tr><td>AI / NLP</td><td>scikit-learn <code>TfidfVectorizer</code>, cosine similarity</td><td>Course concepts applied: tokenisation, stop-word removal, n-grams, TF-IDF. Fast, explainable and works offline with no GPU or paid API.</td></tr>
+    <tr><td>Learner model</td><td>Exponential-moving-average mastery, rule-based intent detection</td><td>Simple, transparent and testable; difficulty and recommendations can be explained to a student or teacher.</td></tr>
+    <tr><td>Backend</td><td>Python 3, Flask (JSON REST API)</td><td>Lightweight, easy to deploy on a school computer or free hosting.</td></tr>
+    <tr><td>Database</td><td>SQLite</td><td>Zero configuration; private local storage of profile, mastery and history.</td></tr>
+    <tr><td>Frontend</td><td>HTML5, CSS3, vanilla JavaScript</td><td>No build step, small page weight, mobile-first responsive design.</td></tr>
+    <tr><td>Content</td><td>JSON knowledge base (English + Hindi)</td><td>Teachers can add topics without coding.</td></tr>
+    <tr><td>Quality</td><td>Python <code>unittest</code>, Playwright + headless Chrome</td><td>18 automated tests; real screenshots captured from the running app.</td></tr>
+    <tr><td>Version control</td><td>Git / GitHub, MIT licence</td><td>Open source so schools and NGOs can reuse and improve it.</td></tr>
+  </table>
+  <div class="card warn"><b>Design decision.</b> No neural network or paid generative API is used in this version. With a small, curated syllabus, TF-IDF retrieval is accurate, cheap, explainable and cannot “hallucinate”. Neural embeddings / an LLM are planned as future scope for wider coverage.</div>
+
+  <!-- ============ 6 ============ -->
+  <h2 class="pagebreak"><span class="n">6</span>Project Screenshots (Proof of Work)</h2>
+  <p>All screenshots below were captured from the <b>real running application</b> (headless Chrome driven by <code>tools/take_screenshots.py</code> in the repository), not mock-ups. Phone screenshots use a 430 px-wide mobile screen.</p>
+
+  <div class="shots">
+    <figure><img src="screenshots/01_home.png"><figcaption><b>1. Homepage.</b> Welcome, suggestion chips, language toggle, four tabs.</figcaption></figure>
+    <figure><img src="screenshots/02_explain.png"><figcaption><b>2. Explanation.</b> “How do plants make food?” matched to Photosynthesis.</figcaption></figure>
+    <figure><img src="screenshots/03_hindi.png"><figcaption><b>3. Hindi mode.</b> One tap returns the Hindi explanation.</figcaption></figure>
+    <figure><img src="screenshots/06_example.png"><figcaption><b>4. Follow-up.</b> “Show an example” reuses the remembered topic (Ohm’s law).</figcaption></figure>
+    <figure><img src="screenshots/04_quiz_correct.png"><figcaption><b>5. Correct answer.</b> Green highlight, explanation, XP and mastery.</figcaption></figure>
+    <figure><img src="screenshots/05_quiz_wrong.png"><figcaption><b>6. Wrong answer.</b> Mistake in red, right answer in green, explanation.</figcaption></figure>
+    <figure><img src="screenshots/10_practice.png"><figcaption><b>7. Practice tab.</b> Pick a topic or “Recommended”; difficulty adapts.</figcaption></figure>
+    <figure><img src="screenshots/07_recommend.png"><figcaption><b>8. Recommendation.</b> “What should I study next?” with the reason.</figcaption></figure>
+    <figure><img src="screenshots/08_progress.png"><figcaption><b>9. Progress dashboard.</b> Level, XP, streak, mastery bars.</figcaption></figure>
+    <figure><img src="screenshots/09_progress_bottom.png"><figcaption><b>10. Dashboard (lower).</b> More topic bars and earned badges.</figcaption></figure>
+    <figure><img src="screenshots/11_library.png"><figcaption><b>11. Topic library.</b> Twelve topics by subject; tap to learn.</figcaption></figure>
+  </div>
+  <figure class="wide"><img src="screenshots/12_desktop.png"><figcaption><b>12. Laptop view.</b> The same app on a wide screen.</figcaption></figure>
+
+  <!-- ============ 7 ============ -->
+  <h2><span class="n">7</span>Open Source Repository</h2>
+  <div class="card hl">
+    <b>GitHub repository link:</b><br>
+    <span class="url"><a href="__GITHUB__">__GITHUB__</a></span>
+  </div>
+  <p>The repository contains the complete source code, the knowledge base, tests, evaluation script, screenshots and documentation, released under the <b>MIT licence</b>.</p>
+<pre>vidyasaathi/
+├── app.py                     Flask routes (/api/chat, /api/quiz, /api/answer, /api/progress, ...)
+├── tutor.py                   KnowledgeBase (TF-IDF) · Store (SQLite) · AdaptiveEngine · Tutor
+├── data/knowledge_base.json   12 topics: explanations, examples, tips, Hindi text, 36 quiz questions
+├── templates/index.html       Single-page UI
+├── static/style.css, app.js   Mobile-first styling and front-end logic
+├── tests/test_tutor.py        18 unit and API tests
+├── evaluate.py                Topic-matching evaluation (dev / held-out / out-of-scope)
+├── tools/take_screenshots.py  Captures real screenshots of the running app
+├── docs/                      screenshots, evaluation.json, test output
+├── requirements.txt · README.md · LICENSE</pre>
+  <h3>How to run it</h3>
+<pre>git clone __GITHUB__.git
+cd vidyasaathi
+python -m venv .venv &amp;&amp; source .venv/bin/activate     # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python app.py                                         # open http://127.0.0.1:5000
+python -m unittest discover -s tests -v               # run the 18 tests
+python evaluate.py                                    # reproduce the accuracy numbers</pre>
+
+  <!-- ============ 8 ============ -->
+  <h2><span class="n">8</span>Future Scope</h2>
+  <div class="grid2">
+    <div class="card"><b>📈 Wider content</b><br>Cover the full NCERT syllabus for Classes 6–12, add Hindi quiz questions and more Indian languages (Tamil, Telugu, Bengali, Marathi…).</div>
+    <div class="card"><b>🧠 Smarter AI</b><br>Replace TF-IDF with multilingual sentence embeddings or an LLM with retrieval, understand romanised Hindi (“kaise jodte hain”) and generate fresh practice questions.</div>
+    <div class="card"><b>🎙️ Voice &amp; offline</b><br>Speech input/output for students who find typing hard, and an installable offline PWA for areas with poor connectivity.</div>
+    <div class="card"><b>📱 More channels</b><br>Connect the same tutor to WhatsApp or a Botpress chatbot so students can learn where they already are.</div>
+    <div class="card"><b>👩‍🏫 Teacher &amp; parent tools</b><br>Class dashboards, weak-topic reports, teacher-reviewed content and downloadable progress certificates.</div>
+    <div class="card"><b>♿ Accessibility &amp; inclusion</b><br>Screen-reader support, dyslexia-friendly fonts, adjustable text size and low-literacy picture explanations for children with disabilities.</div>
+  </div>
+
+  <!-- ============ APPENDIX A ============ -->
+  <h2 class="pagebreak"><span class="n">A</span>Appendix A — Testing and Evaluation</h2>
+  <h3>Automated tests (18 passing)</h3>
+  <p>The tests cover data quality (every question has a valid answer and three difficulty levels; prerequisites exist), English and Hindi search, rejection of off-topic queries, mastery maths, streak logic, adaptive difficulty, prerequisite-aware recommendation, “all topics mastered”, quiz answers not leaking to the browser, and the full API round-trip with input validation.</p>
+<pre>__TESTS__</pre>
+
+  <h3>How well does the tutor understand questions?</h3>
+  <p>Three query sets were used. A query counts as correct only if the top topic is right <b>and</b> the similarity is above the chatbot's acceptance threshold (0.12) — exactly what the live bot does.</p>
+  <div class="brow"><div>Development set (48 queries, used while tuning)</div><div class="bar"><i style="width:__DEV__%"></i></div><div><b>__DEV__%</b></div></div>
+  <div class="brow"><div><b>Held-out set (24 NEW queries, written after tuning)</b></div><div class="bar"><i style="width:__HELD__%"></i></div><div><b>__HELD__%</b></div></div>
+  <div class="brow"><div>Held-out, correct topic within top 3</div><div class="bar"><i style="width:__HELD3__%"></i></div><div><b>__HELD3__%</b></div></div>
+  <div class="brow"><div>Off-topic questions correctly rejected (12)</div><div class="bar"><i style="width:__OOS__%"></i></div><div><b>__OOS__%</b></div></div>
+  <div class="card warn">
+    <b>Honest reading of the results.</b> The development score is optimistic because I tuned keywords and the threshold on it. The <b>held-out score (__HELD__%)</b> is the realistic estimate. Misses were mostly very short or numbers-only questions (“what is 2/3 times 3/4”), and a few off-topic questions that share words with a topic (e.g. “how to learn guitar” matched Machine Learning). These weaknesses motivate the embedding-based upgrade listed under Future Scope.
+  </div>
+
+  <!-- ============ APPENDIX B ============ -->
+  <h2><span class="n">B</span>Appendix B — Responsible AI, Privacy and Limitations</h2>
+  <ul>
+    <li><b>Accuracy first.</b> All explanations and quiz answers are written into a curated knowledge base, so the bot does not invent facts. Content should be reviewed by a teacher before classroom use.</li>
+    <li><b>Honesty.</b> If the similarity is low, the bot says “I am not sure I understood” and offers nearby topics.</li>
+    <li><b>Privacy.</b> No login, e-mail, phone number or tracking. A random anonymous ID is stored in the browser, and progress is stored in a local SQLite file. Nothing is sent to third parties.</li>
+    <li><b>Fairness.</b> Works in two languages, on low-end devices and low bandwidth; free for all.</li>
+    <li><b>Limitations.</b> Only 12 topics; Hindi explanations are provided but quiz questions are in English; romanised Hindi is not understood; TF-IDF does not understand meaning like Transformer models; mastery is estimated from few questions per topic.</li>
+  </ul>
+
+  <!-- ============ APPENDIX C ============ -->
+  <h2><span class="n">C</span>Appendix C — Sources</h2>
+  <ol style="font-size:9.6pt">
+    <li>UN Department of Economic and Social Affairs, <i>Sustainable Development Goals Report 2026 — Goal 4: Quality Education</i> (273 million children and young people out of school; low proficiency). <span class="url">unstats.un.org/sdgs/report/2026/Goal-04/</span></li>
+    <li>United Nations, <i>Goal 4: Ensure inclusive and equitable quality education</i> — targets 4.1 and 4.5. <span class="url">un.org/sustainabledevelopment/education</span></li>
+    <li>Ministry of Education (PIB), <i>Annual Status of Education Report (ASER) 2024</i>, 4 Feb 2025 (enrolment above 95%; Std V government-school reading 44.8%). <span class="url">pib.gov.in</span></li>
+    <li>ASER Centre / Pratham, <i>ASER 2024 National Findings</i> (Std III government-school reading 23.4%). <span class="url">asercentre.org</span></li>
+    <li>Ministry of Statistics and Programme Implementation (PIB), <i>Comprehensive Modular Survey: Education, 2025 (NSS 80th round)</i>, 26 Aug 2025 — 27% of students in private coaching; ₹2,409 average annual spend per student; government schools 66% of rural enrolment. <span class="url">pib.gov.in</span> (figures as reported by Careers360, Free Press Journal and India TV).</li>
+    <li>Scikit-learn documentation — TfidfVectorizer and cosine similarity. <span class="url">scikit-learn.org</span></li>
+  </ol>
+  <p style="margin-top:14pt;text-align:center"><small>VidyaSaathi · Capstone Project · SDG 4 Quality Education · __NAME__</small></p>
+</section>
+</body>
+</html>
